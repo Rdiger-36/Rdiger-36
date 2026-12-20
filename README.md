@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Niklas 👋</h1>
 
 <p align="center">
-  Coding is my hobby. I enjoy building things that make everyday life easier, whether that's developing integrations between my 3D printer, Home Assistant, and Spoolman, mobile app development for Android and iOS with Flutter, or building Java tools.
+  Coding is my hobby. I enjoy building things that make everyday life easier, whether that's developing integrations between my 3D printer, Home Assistant, and Spoolman, plugins for my Jellyfin media server, mobile app development for Android and iOS with Flutter, or building Java tools.
 </p>
 
 <p align="center">
@@ -19,6 +19,7 @@
 ### 🚀 About Me
 
 - 🎯 Released **[DartScore](https://github.com/Rdiger-36/DartScore)**, an offline dart scoring app for Android & iOS built with Flutter
+- ⚡ Built **[QuickZap](https://github.com/Rdiger-36/QuickZap)**, a Jellyfin plugin that makes live TV channel switching about twice as fast
 - 🔭 I'm working on integrations between **Bambu Lab 3D printers**, **Home Assistant**, and **Spoolman**
 - 🛠️ I enjoy building practical tools that connect hardware and software (MQTT, automation, add-ons)
 - 📱 I build mobile apps with **Flutter/Dart** and handy **Java** utilities (media downloaders, image conversion tools)
@@ -30,6 +31,8 @@
 ### 🧰 Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -37,23 +40,34 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![Jellyfin](https://img.shields.io/badge/Jellyfin-AA5CC3?style=for-the-badge&logo=jellyfin&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
 ### 📌 Project Highlights
 
+#### 🧵 3D Printing
+
 - **[HaspelSync](https://github.com/Rdiger-36/HaspelSync)**
-  Keeps a Bambu Lab AMS in sync with Spoolman, formerly bambulab-ams-spoolman-filamentstatus. Tracks what a print actually consumes and books it onto the right spool via MQTT.
+  Keeps a Bambu Lab AMS in sync with Spoolman, formerly bambulab-ams-spoolman-filamentstatus. Tracks what a print actually consumes (down to 0.1 g) and books it onto the right spool via MQTT. Works with spools from any manufacturer.
   ![Stars](https://img.shields.io/github/stars/Rdiger-36/HaspelSync?style=social)
 
+- **[HaspelSync-HA](https://github.com/Rdiger-36/HaspelSync-HA)**
+  Home Assistant integration (HACS) that brings HaspelSync into Home Assistant: AMS slots, units and prints as sensors and switches.
+  ![Stars](https://img.shields.io/github/stars/Rdiger-36/HaspelSync-HA?style=social)
+
 - **[StudioBridge](https://github.com/Rdiger-36/StudioBridge)**
-  Adds Bambu Lab 3D printers from other accessible networks to Bambu Studio.
+  Adds Bambu Lab 3D printers from other accessible networks to Bambu Studio. Written in Java.
   ![Stars](https://img.shields.io/github/stars/Rdiger-36/StudioBridge?style=social)
 
-- **[HaspelSync-HA](https://github.com/Rdiger-36/HaspelSync-HA)**
-  Home Assistant integration (HACS) that brings HaspelSync into Home Assistant as sensors and switches.
-  ![Stars](https://img.shields.io/github/stars/Rdiger-36/HaspelSync-HA?style=social)
+#### 📺 Media Server
+
+- **[QuickZap](https://github.com/Rdiger-36/QuickZap)**
+  Faster live TV channel switching for Jellyfin. Uses short HLS segments for live TV, so every client (web, phone, TV) starts a channel roughly twice as fast. No client changes, no reverse proxy, no patched Jellyfin. Installable from its own plugin repository. Built with C# / .NET.
+  ![Stars](https://img.shields.io/github/stars/Rdiger-36/QuickZap?style=social)
+
+#### 📱 Mobile Apps
 
 - **[DartScore](https://github.com/Rdiger-36/DartScore)**
   A feature-rich offline dart scoring app for Android & iOS with X01, Cricket, Shanghai & Around the Clock, detailed stats, dartboard heatmaps, checkout suggestions and device-to-device sync without internet. Built with Flutter.
