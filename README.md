@@ -73,11 +73,6 @@
   A feature-rich offline dart scoring app for Android & iOS with X01, Cricket, Shanghai & Around the Clock, detailed stats, dartboard heatmaps, checkout suggestions and device-to-device sync without internet. Built with Flutter.
   ![Stars](https://img.shields.io/github/stars/Rdiger-36/DartScore?style=social)
 
-#### 🧪 Playground
-
-- **[sandbox](https://github.com/Rdiger-36/sandbox)**
-  My playground for small tools, drafts and experiments that may grow into real projects one day.
-
 ---
 
 ### 📊 GitHub Stats
