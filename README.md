@@ -20,6 +20,7 @@
 
 - 🎯 Released **[DartScore](https://github.com/Rdiger-36/DartScore)**, an offline dart scoring app for Android & iOS built with Flutter
 - ⚡ Built **[QuickZap](https://github.com/Rdiger-36/QuickZap)**, a Jellyfin plugin that makes live TV channel switching about twice as fast
+- 🖥️ Built **[GiggleScope](https://github.com/Rdiger-36/GiggleScope)**, a task manager for home servers that runs in the browser
 - 🔭 I'm working on integrations between **Bambu Lab 3D printers**, **Home Assistant**, and **Spoolman**
 - 🛠️ I enjoy building practical tools that connect hardware and software (MQTT, automation, add-ons)
 - 📱 I build mobile apps with **Flutter/Dart** and handy **Java** utilities (media downloaders, image conversion tools)
@@ -66,6 +67,12 @@
 - **[QuickZap](https://github.com/Rdiger-36/QuickZap)**
   Faster live TV channel switching for Jellyfin. Uses short HLS segments for live TV, so every client (web, phone, TV) starts a channel roughly twice as fast. No client changes, no reverse proxy, no patched Jellyfin. Installable from its own plugin repository. Built with C# / .NET.
   ![Stars](https://img.shields.io/github/stars/Rdiger-36/QuickZap?style=social)
+
+#### 🖥️ Home Server
+
+- **[GiggleScope](https://github.com/Rdiger-36/GiggleScope)**
+  A task manager for your whole home server, in the browser. Shows which process, container or service is using CPU, memory, network, disks and GPU, now and over the last days. Also watches storage, backups, certificates and updates, and sends alerts to your phone. Read-only and runs in Docker or Podman. Built with Python, currently in pre-release.
+  ![Stars](https://img.shields.io/github/stars/Rdiger-36/GiggleScope?style=social)
 
 #### 📱 Mobile Apps
 
